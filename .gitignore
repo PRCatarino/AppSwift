@@ -1,0 +1,12 @@
+.DS_Store
+/.build
+/Packages
+xcuserdata/
+DerivedData/
+.netrc
+/xtool
+/ref
+/build
+/Payload
+/*.xcodeproj
+*.ipa
